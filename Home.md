@@ -17,3 +17,5 @@ A JavaScript library for building user interface.
 ```
 $ git clone git@github.com:murajun1978/es6-react-hands-on.git
 ```
+
+* [Development Environment Setup](https://github.com/murajun1978/es6-react-hands-on/wiki/DevelopmentEnvironmentSetup)
