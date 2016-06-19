@@ -67,7 +67,7 @@ $ open http://localhost:5000
 Congratulations 🎉
 
 #### Change message
-```
+```diff
 // src/components/App.js
 
 import React from 'react'
@@ -95,7 +95,7 @@ $ npm i -D react-hot-loader
 ```
 
 #### Add plugin
-```
+```diff
 // webpack.config.js
 
 + var webpack = require('webpack');
@@ -128,7 +128,7 @@ module.exports = {
 ```
 
 #### Change Component
-```
+```diff
 // src/components/App.js
 
 import React from 'react'
@@ -157,7 +157,7 @@ $ open http://localhost:5000
 ```
 
 #### Change message
-```
+```diff
 import React from 'react'
 
 class App extends React.Component {
