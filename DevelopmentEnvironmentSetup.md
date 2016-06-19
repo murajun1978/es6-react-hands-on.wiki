@@ -30,7 +30,7 @@ $ npm i -D webpack webpack-dev-server babel-core babel-loader babel-preset-react
 
 module.exports = {
   entry: './src/index',
-  outpur: {
+  output: {
     filename: 'bundle.js',
     publicPath: '/static/'
   },
