@@ -1,4 +1,4 @@
-### Hello World
+### Props
 #### Completed code
 ```
 $ git checkout react-props
