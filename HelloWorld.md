@@ -1,4 +1,3 @@
-### Hello World
 #### Completed code
 ```
 $ git checkout hello-world

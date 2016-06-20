@@ -1,4 +1,3 @@
-## Development Environment Setup
 #### Completed code
 ```
 $ git checkout development-environment-setup

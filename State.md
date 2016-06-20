@@ -1,4 +1,3 @@
-### State
 #### Completed code
 ```
 $ git checkout react-state
